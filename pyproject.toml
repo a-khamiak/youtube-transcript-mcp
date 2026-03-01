@@ -1,0 +1,13 @@
+[project]
+name = "youtube-transcript-mcp"
+version = "1.0.0"
+description = "MCP server that extracts YouTube video transcripts for Claude"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]",
+    "youtube-transcript-api",
+    "pydantic>=2.0",
+]
+
+[project.scripts]
+youtube-transcript-mcp = "server:mcp.run"
